@@ -1,0 +1,21 @@
+{
+  "title": "Possibilités",
+  "intro": "Trois axes simples pour travailler ensemble autour du web, de l'automatisation et de l'intelligence artificielle.",
+  "offers": [
+    {
+      "title": "Création & évolution de sites internet",
+      "description": "Conception de sites clairs, rapides et faciles à faire vivre (dont des sites WordPress ou des sites statiques légers et maintenables).",
+      "details": "Cadrage, structure, design sobre et autonomie d'édition"
+    },
+    {
+      "title": "Outils d'automatisation",
+      "description": "Mise en place de scripts et de workflows pour automatiser les tâches répétitives, synchroniser des informations et fiabiliser les processus.",
+      "details": "Gain de temps, moins d'erreurs manuelles, intégration progressive"
+    },
+    {
+      "title": "Projets IA & prototypes utiles",
+      "description": "Accompagnement concret sur l'IA : assistants conversationnels, aides à la rédaction/organisation ou prototypes (comme un clone IA de présentation).",
+      "details": "Approche pragmatique, transparente et adaptée à votre contexte"
+    }
+  ]
+}

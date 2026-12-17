@@ -1,0 +1,34 @@
+{
+  "title": "Réalisations",
+  "intro": "Une sélection simple de sites internet, d'outils d'automatisation et de projets IA conçus par Jean-Paul Varga, dont deux exemples de sites WordPress.",
+  "items": [
+    {
+      "title": "Accompagnement des expatriés — Bruno Courtois (WordPress)",
+      "category": "Site internet · WordPress",
+      "summary": "Exemple de site WordPress éditorial consacré à l'accompagnement des expatriés et à la Gestalt-thérapie : structure claire, lecture apaisée et mise en valeur des parcours d'adaptation à l'étranger.",
+      "image": "",
+      "url": "https://bcourtois-gestalt-therapie.com/decouvrir-laccompagnement-des-expatries/"
+    },
+    {
+      "title": "Gestalt-thérapie à Lille — Véronique Touzan (WordPress)",
+      "category": "Site internet · WordPress",
+      "summary": "Exemple de site WordPress sobre et lisible présentant la pratique de la Gestalt-thérapie, les articles thématiques et l'accès aux informations de consultation.",
+      "image": "",
+      "url": "https://gestalt-therapie-lille.fr/"
+    },
+    {
+      "title": "Flux d'automatisation & tâches répétitives",
+      "category": "Automatisation",
+      "summary": "Conception d'outils d'automatisation simples et fiables pour fluidifier les échanges de données, réduire les saisies manuelles et gagner du temps au quotidien.",
+      "image": "",
+      "url": "#contact"
+    },
+    {
+      "title": "Projets IA & assistants sur mesure",
+      "category": "Intelligence artificielle",
+      "summary": "Expérimentation et mise en place de solutions IA pratiques (assistants dédiés, recherche ou structuration d'informations, et prototypes de clone IA) au service de besoins concrets.",
+      "image": "",
+      "url": "#contact"
+    }
+  ]
+}
